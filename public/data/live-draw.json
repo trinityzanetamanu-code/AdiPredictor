@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "retrieved_at": "2026-11-29T01:34:54+07:00",
+  "retrieved_at": "2026-11-29T07:01:52+07:00",
   "markets": {
     "SDY": {
       "market": "SDY",
@@ -80,21 +80,21 @@
       ],
       "source_conflicts": [],
       "retrieved_at": "2026-11-29T01:34:54+07:00",
-      "dataset_4d": "3843",
+      "dataset_4d": "4877",
       "matches_dataset": null,
-      "dataset_latest_date": "2026-11-23",
+      "dataset_latest_date": "2026-11-24",
       "source_verification": "structurally_valid_single_source"
     }
   },
   "status": {
     "HK": {
-      "last_checked_at": "2026-11-29T01:34:54+07:00",
+      "last_checked_at": "2026-11-29T07:01:52+07:00",
       "last_valid_result": {
-        "id": 20261123,
-        "tanggal": "23 Nov 2026",
-        "periode": "HK-3614",
-        "nomor": "3843",
-        "result_date": "2026-11-23",
+        "id": 20261124,
+        "tanggal": "24 Nov 2026",
+        "periode": "HK-3615",
+        "nomor": "4877",
+        "result_date": "2026-11-24",
         "market": "HK",
         "source_id": "livenomor_hk",
         "source_name": "LiveNomor Hongkong",
@@ -102,7 +102,7 @@
         "source_ids": [
           "livenomor_hk"
         ],
-        "collected_at": "2026-11-24T03:05:24+07:00",
+        "collected_at": "2026-11-29T07:01:52+07:00",
         "verification": "provisional_primary",
         "confirmations": 1
       },
@@ -129,7 +129,7 @@
       "health": "DEGRADED"
     },
     "SDY": {
-      "last_checked_at": "2026-11-29T01:34:54+07:00",
+      "last_checked_at": "2026-11-29T07:01:52+07:00",
       "last_valid_result": {
         "id": 20261128,
         "tanggal": "28 Nov 2026",

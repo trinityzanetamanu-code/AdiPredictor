@@ -1,29 +1,35 @@
 {
   "schema_version": 2,
-  "collected_at": "2026-11-29T01:34:54+07:00",
+  "collected_at": "2026-11-29T07:01:52+07:00",
   "target_year": 2026,
   "timezone": "Asia/Jakarta",
   "markets": {
     "HK": {
       "market": "HK",
-      "status": "no_change",
+      "status": "updated",
       "verification_mode": "crosscheck_or_qualified_primary",
       "successful_sources": [
         "livenomor_hk"
       ],
       "parsed_counts": {
-        "livenomor_hk": 327
+        "livenomor_hk": 328
       },
-      "verified_count": 327,
-      "new_count": 0,
+      "verified_count": 328,
+      "new_count": 1,
       "replaced_legacy_count": 0,
-      "new_results": [],
+      "new_results": [
+        {
+          "date": "2026-11-24",
+          "number": "4877",
+          "verification": "provisional_primary"
+        }
+      ],
       "latest": {
-        "id": 20261123,
-        "tanggal": "23 Nov 2026",
-        "periode": "HK-3614",
-        "nomor": "3843",
-        "result_date": "2026-11-23",
+        "id": 20261124,
+        "tanggal": "24 Nov 2026",
+        "periode": "HK-3615",
+        "nomor": "4877",
+        "result_date": "2026-11-24",
         "market": "HK",
         "source_id": "livenomor_hk",
         "source_name": "LiveNomor Hongkong",
@@ -31,13 +37,13 @@
         "source_ids": [
           "livenomor_hk"
         ],
-        "collected_at": "2026-11-24T03:05:24+07:00",
+        "collected_at": "2026-11-29T07:01:52+07:00",
         "verification": "provisional_primary",
         "confirmations": 1
       },
       "latest_verified": {
-        "date": "2026-11-23",
-        "number": "3843",
+        "date": "2026-11-24",
+        "number": "4877",
         "verification": "provisional_primary",
         "source_ids": [
           "livenomor_hk"
@@ -73,11 +79,11 @@
           "historical_sequence_matches": 8,
           "historical_sequence_compared": 8,
           "historical_conflicts": {},
-          "latest_date": "2026-11-23",
-          "latest_result": "3843",
-          "source_first_seen_at": "2026-11-24T03:05:24+07:00",
+          "latest_date": "2026-11-24",
+          "latest_result": "4877",
+          "source_first_seen_at": "2026-11-29T07:01:52+07:00",
           "expected_draw_date": "2026-11-28",
-          "latency_minutes": 245,
+          "latency_minutes": 6241,
           "source_stale": true,
           "reason": "EXPECTED_NEW_DRAW_BUT_SOURCE_STALE",
           "health": "STALE"
@@ -97,9 +103,9 @@
           "health": "STALE"
         }
       },
-      "last_successful_data_update": "2026-11-24T03:05:24+07:00",
-      "last_source_check": "2026-11-29T01:34:54+07:00",
-      "latest_source_draw_date": "2026-11-23"
+      "last_successful_data_update": "2026-11-29T07:01:52+07:00",
+      "last_source_check": "2026-11-29T07:01:52+07:00",
+      "latest_source_draw_date": "2026-11-24"
     },
     "SDY": {
       "market": "SDY",
@@ -156,12 +162,12 @@
       ],
       "source_health": {},
       "last_successful_data_update": "2026-11-28T17:53:46+07:00",
-      "last_source_check": "2026-11-29T01:34:54+07:00",
+      "last_source_check": "2026-11-29T07:01:52+07:00",
       "latest_source_draw_date": "2026-11-28"
     },
     "SGP": {
       "market": "SGP",
-      "status": "updated",
+      "status": "no_change",
       "verification_mode": "crosscheck",
       "successful_sources": [
         "paitosgplengkap",
@@ -172,15 +178,9 @@
         "nexipools_sgp": 30
       },
       "verified_count": 30,
-      "new_count": 1,
+      "new_count": 0,
       "replaced_legacy_count": 0,
-      "new_results": [
-        {
-          "date": "2026-11-28",
-          "number": "1487",
-          "verification": "confirmed_2_sources"
-        }
-      ],
+      "new_results": [],
       "latest": {
         "id": 20261128,
         "tanggal": "28 Nov 2026",
@@ -211,7 +211,7 @@
       "source_errors": [],
       "source_health": {},
       "last_successful_data_update": "2026-11-29T01:34:54+07:00",
-      "last_source_check": "2026-11-29T01:34:54+07:00",
+      "last_source_check": "2026-11-29T07:01:52+07:00",
       "latest_source_draw_date": "2026-11-28"
     }
   }
