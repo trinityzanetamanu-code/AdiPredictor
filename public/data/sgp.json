@@ -1,5 +1,41 @@
 [
   {
+    "id": 20261130,
+    "tanggal": "30 Nov 2026",
+    "periode": "SGP-2531",
+    "nomor": "6227",
+    "result_date": "2026-11-30",
+    "market": "SGP",
+    "source_id": "paitosgplengkap",
+    "source_name": "Paito SGP Lengkap",
+    "source_url": "https://paitosgplengkap.org/data/2026/",
+    "source_ids": [
+      "paitosgplengkap",
+      "nexipools_sgp"
+    ],
+    "collected_at": "2026-11-30T21:32:02+07:00",
+    "verification": "confirmed_2_sources",
+    "confirmations": 2
+  },
+  {
+    "id": 20261129,
+    "tanggal": "29 Nov 2026",
+    "periode": "SGP-2530",
+    "nomor": "7981",
+    "result_date": "2026-11-29",
+    "market": "SGP",
+    "source_id": "paitosgplengkap",
+    "source_name": "Paito SGP Lengkap",
+    "source_url": "https://paitosgplengkap.org/data/2026/",
+    "source_ids": [
+      "paitosgplengkap",
+      "nexipools_sgp"
+    ],
+    "collected_at": "2026-11-30T21:32:02+07:00",
+    "verification": "confirmed_2_sources",
+    "confirmations": 2
+  },
+  {
     "id": 20261128,
     "tanggal": "28 Nov 2026",
     "periode": "SGP-2529",
