@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "collected_at": "2026-12-01T11:56:51+07:00",
+  "collected_at": "2026-12-02T06:35:29+07:00",
   "target_year": 2026,
   "timezone": "Asia/Jakarta",
   "markets": {
@@ -12,24 +12,24 @@
         "livenomor_hk"
       ],
       "parsed_counts": {
-        "livenomor_hk": 330
+        "livenomor_hk": 331
       },
-      "verified_count": 330,
+      "verified_count": 331,
       "new_count": 1,
       "replaced_legacy_count": 0,
       "new_results": [
         {
-          "date": "2026-11-26",
-          "number": "5905",
+          "date": "2026-11-27",
+          "number": "4291",
           "verification": "provisional_primary"
         }
       ],
       "latest": {
-        "id": 20261126,
-        "tanggal": "26 Nov 2026",
-        "periode": "HK-3617",
-        "nomor": "5905",
-        "result_date": "2026-11-26",
+        "id": 20261127,
+        "tanggal": "27 Nov 2026",
+        "periode": "HK-3618",
+        "nomor": "4291",
+        "result_date": "2026-11-27",
         "market": "HK",
         "source_id": "livenomor_hk",
         "source_name": "LiveNomor Hongkong",
@@ -37,13 +37,13 @@
         "source_ids": [
           "livenomor_hk"
         ],
-        "collected_at": "2026-12-01T11:56:51+07:00",
+        "collected_at": "2026-12-02T06:35:29+07:00",
         "verification": "provisional_primary",
         "confirmations": 1
       },
       "latest_verified": {
-        "date": "2026-11-26",
-        "number": "5905",
+        "date": "2026-11-27",
+        "number": "4291",
         "verification": "provisional_primary",
         "source_ids": [
           "livenomor_hk"
@@ -65,11 +65,11 @@
           "historical_sequence_matches": 0,
           "historical_sequence_compared": 0,
           "historical_conflicts": {},
-          "latest_date": "2026-11-30",
-          "latest_result": "5905",
-          "source_first_seen_at": "2026-12-01T11:56:51+07:00",
-          "expected_draw_date": "2026-11-30",
-          "latency_minutes": 776,
+          "latest_date": "2026-12-01",
+          "latest_result": "4291",
+          "source_first_seen_at": "2026-12-02T06:35:29+07:00",
+          "expected_draw_date": "2026-12-01",
+          "latency_minutes": 455,
           "source_stale": false,
           "reason": "FRESH",
           "health": "HEALTHY"
@@ -79,11 +79,11 @@
           "historical_sequence_matches": 8,
           "historical_sequence_compared": 8,
           "historical_conflicts": {},
-          "latest_date": "2026-11-26",
-          "latest_result": "5905",
-          "source_first_seen_at": "2026-12-01T11:56:51+07:00",
-          "expected_draw_date": "2026-11-30",
-          "latency_minutes": 6536,
+          "latest_date": "2026-11-27",
+          "latest_result": "4291",
+          "source_first_seen_at": "2026-12-02T06:35:29+07:00",
+          "expected_draw_date": "2026-12-01",
+          "latency_minutes": 6215,
           "source_stale": true,
           "reason": "EXPECTED_NEW_DRAW_BUT_SOURCE_STALE",
           "health": "STALE"
@@ -96,20 +96,20 @@
           "latest_date": "2026-11-20",
           "latest_result": "7281",
           "source_first_seen_at": "2026-11-21T00:11:31+07:00",
-          "expected_draw_date": "2026-11-30",
+          "expected_draw_date": "2026-12-01",
           "latency_minutes": 71,
           "source_stale": true,
           "reason": "EXPECTED_NEW_DRAW_BUT_SOURCE_STALE",
           "health": "STALE"
         }
       },
-      "last_successful_data_update": "2026-12-01T11:56:51+07:00",
-      "last_source_check": "2026-12-01T11:56:51+07:00",
-      "latest_source_draw_date": "2026-11-26"
+      "last_successful_data_update": "2026-12-02T06:35:29+07:00",
+      "last_source_check": "2026-12-02T06:35:29+07:00",
+      "latest_source_draw_date": "2026-11-27"
     },
     "SDY": {
       "market": "SDY",
-      "status": "no_change",
+      "status": "updated",
       "verification_mode": "crosscheck",
       "successful_sources": [
         "lomba4d_sdy",
@@ -118,19 +118,30 @@
       ],
       "parsed_counts": {
         "lomba4d_sdy": 10,
-        "waroengtogel_sdy": 305,
-        "livenomor_sdy": 334
+        "waroengtogel_sdy": 306,
+        "livenomor_sdy": 335
       },
-      "verified_count": 294,
-      "new_count": 0,
+      "verified_count": 295,
+      "new_count": 2,
       "replaced_legacy_count": 0,
-      "new_results": [],
+      "new_results": [
+        {
+          "date": "2026-11-21",
+          "number": "9007",
+          "verification": "confirmed_2_sources"
+        },
+        {
+          "date": "2026-12-01",
+          "number": "8587",
+          "verification": "confirmed_3_sources"
+        }
+      ],
       "latest": {
-        "id": 20261130,
-        "tanggal": "30 Nov 2026",
-        "periode": "SD-3621",
-        "nomor": "8127",
-        "result_date": "2026-11-30",
+        "id": 20261201,
+        "tanggal": "01 Des 2026",
+        "periode": "SD-3622",
+        "nomor": "8587",
+        "result_date": "2026-12-01",
         "market": "SDY",
         "source_id": "lomba4d_sdy",
         "source_name": "Lomba4D Sydney Results",
@@ -140,13 +151,13 @@
           "waroengtogel_sdy",
           "livenomor_sdy"
         ],
-        "collected_at": "2026-11-30T21:32:02+07:00",
+        "collected_at": "2026-12-02T06:35:29+07:00",
         "verification": "confirmed_3_sources",
         "confirmations": 3
       },
       "latest_verified": {
-        "date": "2026-11-30",
-        "number": "8127",
+        "date": "2026-12-01",
+        "number": "8587",
         "verification": "confirmed_3_sources",
         "source_ids": [
           "lomba4d_sdy",
@@ -161,9 +172,9 @@
         }
       ],
       "source_health": {},
-      "last_successful_data_update": "2026-11-30T21:32:02+07:00",
-      "last_source_check": "2026-12-01T11:56:51+07:00",
-      "latest_source_draw_date": "2026-11-30"
+      "last_successful_data_update": "2026-12-02T06:35:29+07:00",
+      "last_source_check": "2026-12-02T06:35:29+07:00",
+      "latest_source_draw_date": "2026-12-01"
     },
     "SGP": {
       "market": "SGP",
@@ -211,7 +222,7 @@
       "source_errors": [],
       "source_health": {},
       "last_successful_data_update": "2026-11-30T21:32:02+07:00",
-      "last_source_check": "2026-12-01T11:56:51+07:00",
+      "last_source_check": "2026-12-02T06:35:29+07:00",
       "latest_source_draw_date": "2026-11-30"
     }
   }

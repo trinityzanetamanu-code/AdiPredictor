@@ -1,32 +1,32 @@
 {
   "schema_version": 2,
-  "retrieved_at": "2026-12-01T11:56:51+07:00",
+  "retrieved_at": "2026-12-02T06:35:29+07:00",
   "markets": {
     "SDY": {
       "market": "SDY",
       "source": "SydneyPoolsToday Market Source",
       "source_url": "https://www.sydneypoolstoday.com/live.html",
-      "draw_date": "2026-11-30",
-      "first": "928127",
-      "second": "307215",
-      "third": "120690",
+      "draw_date": "2026-12-01",
+      "first": "648587",
+      "second": "739068",
+      "third": "496790",
       "starter": [
-        "376260"
+        "897718"
       ],
       "consolation": [
-        "886264"
+        "455500"
       ],
-      "full_first_prize_6d": "928127",
-      "derived_4d": "8127",
+      "full_first_prize_6d": "648587",
+      "derived_4d": "8587",
       "source_timezone": "Australia/Sydney",
       "market_timezone": "Australia/Sydney",
       "result_status": "unknown",
       "finality_evidence": null,
       "verification": "matches_prediction_dataset",
-      "retrieved_at": "2026-11-30T21:32:02+07:00",
-      "dataset_4d": "8127",
+      "retrieved_at": "2026-12-02T06:35:29+07:00",
+      "dataset_4d": "8587",
       "matches_dataset": true,
-      "dataset_latest_date": "2026-11-30",
+      "dataset_latest_date": "2026-12-01",
       "source_verification": "structurally_valid_single_source"
     },
     "HK": {
@@ -80,21 +80,21 @@
       ],
       "source_conflicts": [],
       "retrieved_at": "2026-12-01T11:56:51+07:00",
-      "dataset_4d": "5905",
+      "dataset_4d": "4291",
       "matches_dataset": null,
-      "dataset_latest_date": "2026-11-26",
+      "dataset_latest_date": "2026-11-27",
       "source_verification": "structurally_valid_single_source"
     }
   },
   "status": {
     "HK": {
-      "last_checked_at": "2026-12-01T11:56:51+07:00",
+      "last_checked_at": "2026-12-02T06:35:29+07:00",
       "last_valid_result": {
-        "id": 20261126,
-        "tanggal": "26 Nov 2026",
-        "periode": "HK-3617",
-        "nomor": "5905",
-        "result_date": "2026-11-26",
+        "id": 20261127,
+        "tanggal": "27 Nov 2026",
+        "periode": "HK-3618",
+        "nomor": "4291",
+        "result_date": "2026-11-27",
         "market": "HK",
         "source_id": "livenomor_hk",
         "source_name": "LiveNomor Hongkong",
@@ -102,7 +102,7 @@
         "source_ids": [
           "livenomor_hk"
         ],
-        "collected_at": "2026-12-01T11:56:51+07:00",
+        "collected_at": "2026-12-02T06:35:29+07:00",
         "verification": "provisional_primary",
         "confirmations": 1
       },
@@ -111,31 +111,27 @@
       "result_status": "unknown",
       "fetch_errors": [
         {
-          "source_url": "https://www.hongkongpools.com/live.html",
-          "error": "HTTP 403 dari https://www.hongkongpools.com/live.html"
-        },
-        {
-          "source_url": "https://www.hongkongpools.com/live",
-          "error": "HTTP 403 dari https://www.hongkongpools.com/live"
+          "market": "HK",
+          "error": "[{\"source_url\": \"https://www.hongkongpools.com/live.html\", \"error\": \"HTTP 403 dari https://www.hongkongpools.com/live.html\"}, {\"source_url\": \"https://www.hongkongpools.com/live\", \"error\": \"HTTP 403 dari https://www.hongkongpools.com/live\"}, {\"source_url\": \"https://rankcrack.com/hk.php\", \"error\": \"Draw date tidak ditemukan\"}]"
         }
       ],
       "conflicts": [],
       "dataset_conflict": false,
-      "cache_status": "source_observation",
+      "cache_status": "cache",
       "canonical_acceptance": {
         "status": "blocked",
         "reason": "HK_PRIMARY_UNAVAILABLE"
       },
-      "health": "DEGRADED"
+      "health": "FAILED"
     },
     "SDY": {
-      "last_checked_at": "2026-12-01T11:56:51+07:00",
+      "last_checked_at": "2026-12-02T06:35:29+07:00",
       "last_valid_result": {
-        "id": 20261130,
-        "tanggal": "30 Nov 2026",
-        "periode": "SD-3621",
-        "nomor": "8127",
-        "result_date": "2026-11-30",
+        "id": 20261201,
+        "tanggal": "01 Des 2026",
+        "periode": "SD-3622",
+        "nomor": "8587",
+        "result_date": "2026-12-01",
         "market": "SDY",
         "source_id": "lomba4d_sdy",
         "source_name": "Lomba4D Sydney Results",
@@ -145,12 +141,12 @@
           "waroengtogel_sdy",
           "livenomor_sdy"
         ],
-        "collected_at": "2026-11-30T21:32:02+07:00",
+        "collected_at": "2026-12-02T06:35:29+07:00",
         "verification": "confirmed_3_sources",
         "confirmations": 3
       },
       "selected_source": "https://www.sydneypoolstoday.com/live.html",
-      "source_draw_date": "2026-11-30",
+      "source_draw_date": "2026-12-01",
       "result_status": "unknown",
       "fetch_errors": [],
       "conflicts": [],
