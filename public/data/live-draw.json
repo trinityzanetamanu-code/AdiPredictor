@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "retrieved_at": "2026-11-30T21:32:02+07:00",
+  "retrieved_at": "2026-12-01T11:56:51+07:00",
   "markets": {
     "SDY": {
       "market": "SDY",
@@ -33,28 +33,28 @@
       "market": "HK",
       "source": "KocokHK Mirror",
       "source_url": "https://rankcrack.com/hk.php",
-      "draw_date": "2026-11-29",
-      "first": "120578",
-      "second": "213813",
-      "third": "057841",
+      "draw_date": "2026-11-30",
+      "first": "435905",
+      "second": "033150",
+      "third": "793066",
       "starter": [
-        "275994",
-        "976086",
-        "196544",
-        "547325"
+        "250686",
+        "618624",
+        "461727",
+        "004221"
       ],
       "consolation": [
-        "838705",
-        "427390",
-        "561478",
-        "728205",
-        "790715",
-        "114103",
-        "205658",
-        "481218"
+        "076786",
+        "538595",
+        "728786",
+        "953856",
+        "426221",
+        "218586",
+        "788349",
+        "144788"
       ],
-      "full_first_prize_6d": "120578",
-      "derived_4d": "0578",
+      "full_first_prize_6d": "435905",
+      "derived_4d": "5905",
       "source_timezone": "Asia/Hong_Kong",
       "market_timezone": "Asia/Hong_Kong",
       "result_status": "unknown",
@@ -73,28 +73,28 @@
       ],
       "source_observations": [
         {
-          "draw_date": "2026-11-29",
-          "first": "120578",
+          "draw_date": "2026-11-30",
+          "first": "435905",
           "source_url": "https://rankcrack.com/hk.php"
         }
       ],
       "source_conflicts": [],
-      "retrieved_at": "2026-11-29T23:13:29+07:00",
-      "dataset_4d": "0578",
+      "retrieved_at": "2026-12-01T11:56:51+07:00",
+      "dataset_4d": "5905",
       "matches_dataset": null,
-      "dataset_latest_date": "2026-11-25",
+      "dataset_latest_date": "2026-11-26",
       "source_verification": "structurally_valid_single_source"
     }
   },
   "status": {
     "HK": {
-      "last_checked_at": "2026-11-30T21:32:02+07:00",
+      "last_checked_at": "2026-12-01T11:56:51+07:00",
       "last_valid_result": {
-        "id": 20261125,
-        "tanggal": "25 Nov 2026",
-        "periode": "HK-3616",
-        "nomor": "0578",
-        "result_date": "2026-11-25",
+        "id": 20261126,
+        "tanggal": "26 Nov 2026",
+        "periode": "HK-3617",
+        "nomor": "5905",
+        "result_date": "2026-11-26",
         "market": "HK",
         "source_id": "livenomor_hk",
         "source_name": "LiveNomor Hongkong",
@@ -102,12 +102,12 @@
         "source_ids": [
           "livenomor_hk"
         ],
-        "collected_at": "2026-11-29T23:13:29+07:00",
+        "collected_at": "2026-12-01T11:56:51+07:00",
         "verification": "provisional_primary",
         "confirmations": 1
       },
       "selected_source": "https://rankcrack.com/hk.php",
-      "source_draw_date": "2026-11-29",
+      "source_draw_date": "2026-11-30",
       "result_status": "unknown",
       "fetch_errors": [
         {
@@ -129,7 +129,7 @@
       "health": "DEGRADED"
     },
     "SDY": {
-      "last_checked_at": "2026-11-30T21:32:02+07:00",
+      "last_checked_at": "2026-12-01T11:56:51+07:00",
       "last_valid_result": {
         "id": 20261130,
         "tanggal": "30 Nov 2026",
