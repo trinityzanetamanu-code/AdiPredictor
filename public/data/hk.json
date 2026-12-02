@@ -1,5 +1,22 @@
 [
   {
+    "id": 20261128,
+    "tanggal": "28 Nov 2026",
+    "periode": "HK-3619",
+    "nomor": "8519",
+    "result_date": "2026-11-28",
+    "market": "HK",
+    "source_id": "livenomor_hk",
+    "source_name": "LiveNomor Hongkong",
+    "source_url": "https://livenomor.com/",
+    "source_ids": [
+      "livenomor_hk"
+    ],
+    "collected_at": "2026-12-03T01:31:47+07:00",
+    "verification": "provisional_primary",
+    "confirmations": 1
+  },
+  {
     "id": 20261127,
     "tanggal": "27 Nov 2026",
     "periode": "HK-3618",
