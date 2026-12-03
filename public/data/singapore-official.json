@@ -1,6 +1,6 @@
 {
   "source": "Singapore Pools",
-  "retrieved_at": "2026-12-03T01:31:47+07:00",
+  "retrieved_at": "2026-12-04T02:54:28+07:00",
   "official_4d": {
     "draw_date": "2026-12-02",
     "draw_no": "5569",
@@ -34,17 +34,17 @@
     "source_url": "https://www.singaporepools.com.sg/DataFileArchive/Lottery/Output/fourd_result_top_draws_en.html"
   },
   "official_toto": {
-    "draw_date": "2026-11-30",
-    "draw_no": "4239",
+    "draw_date": "2026-12-03",
+    "draw_no": "4240",
     "winning_numbers": [
-      "05",
-      "07",
+      "06",
+      "08",
       "09",
-      "14",
-      "48",
-      "49"
+      "22",
+      "34",
+      "46"
     ],
-    "additional_number": "17",
+    "additional_number": "14",
     "source_url": "https://www.singaporepools.com.sg/DataFileArchive/Lottery/Output/toto_result_top_draws_en.html"
   }
 }

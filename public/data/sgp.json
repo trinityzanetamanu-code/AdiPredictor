@@ -1,5 +1,23 @@
 [
   {
+    "id": 20261202,
+    "tanggal": "02 Des 2026",
+    "periode": "SGP-2532",
+    "nomor": "5705",
+    "result_date": "2026-12-02",
+    "market": "SGP",
+    "source_id": "paitosgplengkap",
+    "source_name": "Paito SGP Lengkap",
+    "source_url": "https://paitosgplengkap.org/data/2026/",
+    "source_ids": [
+      "paitosgplengkap",
+      "nexipools_sgp"
+    ],
+    "collected_at": "2026-12-04T02:54:28+07:00",
+    "verification": "confirmed_2_sources",
+    "confirmations": 2
+  },
+  {
     "id": 20261130,
     "tanggal": "30 Nov 2026",
     "periode": "SGP-2531",
