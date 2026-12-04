@@ -1,5 +1,23 @@
 [
   {
+    "id": 20261204,
+    "tanggal": "04 Des 2026",
+    "periode": "SD-3625",
+    "nomor": "6774",
+    "result_date": "2026-12-04",
+    "market": "SDY",
+    "source_id": "lomba4d_sdy",
+    "source_name": "Lomba4D Sydney Results",
+    "source_url": "https://www.lomba4dqueen.com/hasil/SY",
+    "source_ids": [
+      "lomba4d_sdy",
+      "waroengtogel_sdy"
+    ],
+    "collected_at": "2026-12-04T17:11:05+07:00",
+    "verification": "confirmed_2_sources",
+    "confirmations": 2
+  },
+  {
     "id": 20261203,
     "tanggal": "03 Des 2026",
     "periode": "SD-3624",

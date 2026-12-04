@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "collected_at": "2026-12-04T02:54:28+07:00",
+  "collected_at": "2026-12-04T17:11:05+07:00",
   "target_year": 2026,
   "timezone": "Asia/Jakarta",
   "markets": {
@@ -19,69 +19,24 @@
       ],
       "parsed_counts": {
         "lomba4d_sdy": 10,
-        "waroengtogel_sdy": 308
+        "waroengtogel_sdy": 309
       },
       "verified_count": 10,
-      "new_count": 10,
+      "new_count": 1,
       "replaced_legacy_count": 0,
       "new_results": [
         {
-          "date": "2026-11-24",
-          "number": "1079",
-          "verification": "confirmed_2_sources"
-        },
-        {
-          "date": "2026-11-25",
-          "number": "9583",
-          "verification": "confirmed_2_sources"
-        },
-        {
-          "date": "2026-11-26",
-          "number": "5072",
-          "verification": "confirmed_2_sources"
-        },
-        {
-          "date": "2026-11-27",
-          "number": "9765",
-          "verification": "confirmed_2_sources"
-        },
-        {
-          "date": "2026-11-28",
-          "number": "6395",
-          "verification": "confirmed_2_sources"
-        },
-        {
-          "date": "2026-11-29",
-          "number": "5370",
-          "verification": "confirmed_2_sources"
-        },
-        {
-          "date": "2026-11-30",
-          "number": "8127",
-          "verification": "confirmed_2_sources"
-        },
-        {
-          "date": "2026-12-01",
-          "number": "8587",
-          "verification": "confirmed_2_sources"
-        },
-        {
-          "date": "2026-12-02",
-          "number": "2692",
-          "verification": "confirmed_2_sources"
-        },
-        {
-          "date": "2026-12-03",
-          "number": "8701",
+          "date": "2026-12-04",
+          "number": "6774",
           "verification": "confirmed_2_sources"
         }
       ],
       "latest": {
-        "id": 20261203,
-        "tanggal": "03 Des 2026",
-        "periode": "SD-3624",
-        "nomor": "8701",
-        "result_date": "2026-12-03",
+        "id": 20261204,
+        "tanggal": "04 Des 2026",
+        "periode": "SD-3625",
+        "nomor": "6774",
+        "result_date": "2026-12-04",
         "market": "SDY",
         "source_id": "lomba4d_sdy",
         "source_name": "Lomba4D Sydney Results",
@@ -90,13 +45,13 @@
           "lomba4d_sdy",
           "waroengtogel_sdy"
         ],
-        "collected_at": "2026-12-04T02:54:28+07:00",
+        "collected_at": "2026-12-04T17:11:05+07:00",
         "verification": "confirmed_2_sources",
         "confirmations": 2
       },
       "latest_verified": {
-        "date": "2026-12-03",
-        "number": "8701",
+        "date": "2026-12-04",
+        "number": "6774",
         "verification": "confirmed_2_sources",
         "source_ids": [
           "lomba4d_sdy",
@@ -110,17 +65,17 @@
         },
         {
           "source": "livenomor_sdy",
-          "error": "Fetch gagal untuk https://livenomor.com/data-pengeluaran-sydney-2021/: HTTP 522, body=7235 bytes"
+          "error": "Fetch gagal untuk https://livenomor.com/data-pengeluaran-sydney-2021/: HTTP 521, body=6982 bytes"
         }
       ],
       "source_health": {},
-      "last_successful_data_update": "2026-12-04T02:54:28+07:00",
-      "last_source_check": "2026-12-04T02:54:28+07:00",
-      "latest_source_draw_date": "2026-12-03"
+      "last_successful_data_update": "2026-12-04T17:11:05+07:00",
+      "last_source_check": "2026-12-04T17:11:05+07:00",
+      "latest_source_draw_date": "2026-12-04"
     },
     "SGP": {
       "market": "SGP",
-      "status": "updated",
+      "status": "no_change",
       "verification_mode": "crosscheck",
       "successful_sources": [
         "paitosgplengkap",
@@ -131,15 +86,9 @@
         "nexipools_sgp": 30
       },
       "verified_count": 29,
-      "new_count": 1,
+      "new_count": 0,
       "replaced_legacy_count": 0,
-      "new_results": [
-        {
-          "date": "2026-12-02",
-          "number": "5705",
-          "verification": "confirmed_2_sources"
-        }
-      ],
+      "new_results": [],
       "latest": {
         "id": 20261202,
         "tanggal": "02 Des 2026",
@@ -170,7 +119,7 @@
       "source_errors": [],
       "source_health": {},
       "last_successful_data_update": "2026-12-04T02:54:28+07:00",
-      "last_source_check": "2026-12-04T02:54:28+07:00",
+      "last_source_check": "2026-12-04T17:11:05+07:00",
       "latest_source_draw_date": "2026-12-02"
     }
   }
