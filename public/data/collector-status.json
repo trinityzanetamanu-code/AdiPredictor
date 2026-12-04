@@ -1,13 +1,13 @@
 {
   "schema_version": 2,
-  "collected_at": "2026-12-04T17:11:05+07:00",
+  "collected_at": "2026-12-05T02:01:20+07:00",
   "target_year": 2026,
   "timezone": "Asia/Jakarta",
   "markets": {
     "HK": {
       "market": "HK",
       "status": "error",
-      "error": "Tidak ada result HK qualified yang bebas konflik"
+      "error": "CONFLICT HK 2026-11-24: local=4877 verified_remote=9146"
     },
     "SDY": {
       "market": "SDY",
@@ -15,20 +15,77 @@
       "verification_mode": "crosscheck",
       "successful_sources": [
         "lomba4d_sdy",
-        "waroengtogel_sdy"
+        "waroengtogel_sdy",
+        "livenomor_sdy"
       ],
       "parsed_counts": {
         "lomba4d_sdy": 10,
-        "waroengtogel_sdy": 309
+        "waroengtogel_sdy": 309,
+        "livenomor_sdy": 338
       },
-      "verified_count": 10,
-      "new_count": 1,
+      "verified_count": 298,
+      "new_count": 12,
       "replaced_legacy_count": 0,
       "new_results": [
         {
+          "date": "2026-11-23",
+          "number": "6187",
+          "verification": "confirmed_2_sources"
+        },
+        {
+          "date": "2026-11-24",
+          "number": "1079",
+          "verification": "confirmed_2_sources"
+        },
+        {
+          "date": "2026-11-25",
+          "number": "9583",
+          "verification": "confirmed_3_sources"
+        },
+        {
+          "date": "2026-11-26",
+          "number": "5072",
+          "verification": "confirmed_3_sources"
+        },
+        {
+          "date": "2026-11-27",
+          "number": "9765",
+          "verification": "confirmed_3_sources"
+        },
+        {
+          "date": "2026-11-28",
+          "number": "6395",
+          "verification": "confirmed_3_sources"
+        },
+        {
+          "date": "2026-11-29",
+          "number": "5370",
+          "verification": "confirmed_3_sources"
+        },
+        {
+          "date": "2026-11-30",
+          "number": "8127",
+          "verification": "confirmed_3_sources"
+        },
+        {
+          "date": "2026-12-01",
+          "number": "8587",
+          "verification": "confirmed_3_sources"
+        },
+        {
+          "date": "2026-12-02",
+          "number": "2692",
+          "verification": "confirmed_3_sources"
+        },
+        {
+          "date": "2026-12-03",
+          "number": "8701",
+          "verification": "confirmed_3_sources"
+        },
+        {
           "date": "2026-12-04",
           "number": "6774",
-          "verification": "confirmed_2_sources"
+          "verification": "confirmed_3_sources"
         }
       ],
       "latest": {
@@ -43,58 +100,62 @@
         "source_url": "https://www.lomba4dqueen.com/hasil/SY",
         "source_ids": [
           "lomba4d_sdy",
-          "waroengtogel_sdy"
+          "waroengtogel_sdy",
+          "livenomor_sdy"
         ],
-        "collected_at": "2026-12-04T17:11:05+07:00",
-        "verification": "confirmed_2_sources",
-        "confirmations": 2
+        "collected_at": "2026-12-05T02:01:20+07:00",
+        "verification": "confirmed_3_sources",
+        "confirmations": 3
       },
       "latest_verified": {
         "date": "2026-12-04",
         "number": "6774",
-        "verification": "confirmed_2_sources",
+        "verification": "confirmed_3_sources",
         "source_ids": [
           "lomba4d_sdy",
-          "waroengtogel_sdy"
+          "waroengtogel_sdy",
+          "livenomor_sdy"
         ]
       },
       "source_errors": [
         {
           "source": "datatogel_sdy",
           "error": "Fetch gagal untuk https://w2.datatogel.fit/data-sdy/: HTTPSConnectionPool(host='w2.datatogel.fit', port=443): Max retries exceeded with url: /data-sdy/ (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1018)')))"
-        },
-        {
-          "source": "livenomor_sdy",
-          "error": "Fetch gagal untuk https://livenomor.com/data-pengeluaran-sydney-2021/: HTTP 521, body=6982 bytes"
         }
       ],
       "source_health": {},
-      "last_successful_data_update": "2026-12-04T17:11:05+07:00",
-      "last_source_check": "2026-12-04T17:11:05+07:00",
+      "last_successful_data_update": "2026-12-05T02:01:20+07:00",
+      "last_source_check": "2026-12-05T02:01:20+07:00",
       "latest_source_draw_date": "2026-12-04"
     },
     "SGP": {
       "market": "SGP",
-      "status": "no_change",
+      "status": "updated",
       "verification_mode": "crosscheck",
       "successful_sources": [
         "paitosgplengkap",
         "nexipools_sgp"
       ],
       "parsed_counts": {
-        "paitosgplengkap": 239,
+        "paitosgplengkap": 240,
         "nexipools_sgp": 30
       },
-      "verified_count": 29,
-      "new_count": 0,
+      "verified_count": 30,
+      "new_count": 1,
       "replaced_legacy_count": 0,
-      "new_results": [],
+      "new_results": [
+        {
+          "date": "2026-12-03",
+          "number": "7612",
+          "verification": "confirmed_2_sources"
+        }
+      ],
       "latest": {
-        "id": 20261202,
-        "tanggal": "02 Des 2026",
-        "periode": "SGP-2532",
-        "nomor": "5705",
-        "result_date": "2026-12-02",
+        "id": 20261203,
+        "tanggal": "03 Des 2026",
+        "periode": "SGP-2533",
+        "nomor": "7612",
+        "result_date": "2026-12-03",
         "market": "SGP",
         "source_id": "paitosgplengkap",
         "source_name": "Paito SGP Lengkap",
@@ -103,13 +164,13 @@
           "paitosgplengkap",
           "nexipools_sgp"
         ],
-        "collected_at": "2026-12-04T02:54:28+07:00",
+        "collected_at": "2026-12-05T02:01:20+07:00",
         "verification": "confirmed_2_sources",
         "confirmations": 2
       },
       "latest_verified": {
-        "date": "2026-12-02",
-        "number": "5705",
+        "date": "2026-12-03",
+        "number": "7612",
         "verification": "confirmed_2_sources",
         "source_ids": [
           "paitosgplengkap",
@@ -118,9 +179,9 @@
       },
       "source_errors": [],
       "source_health": {},
-      "last_successful_data_update": "2026-12-04T02:54:28+07:00",
-      "last_source_check": "2026-12-04T17:11:05+07:00",
-      "latest_source_draw_date": "2026-12-02"
+      "last_successful_data_update": "2026-12-05T02:01:20+07:00",
+      "last_source_check": "2026-12-05T02:01:20+07:00",
+      "latest_source_draw_date": "2026-12-03"
     }
   }
 }
