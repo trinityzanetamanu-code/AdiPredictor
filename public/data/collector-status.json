@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "collected_at": "2026-12-05T16:48:01+07:00",
+  "collected_at": "2026-12-06T01:29:01+07:00",
   "target_year": 2026,
   "timezone": "Asia/Jakarta",
   "markets": {
@@ -11,7 +11,7 @@
     },
     "SDY": {
       "market": "SDY",
-      "status": "updated",
+      "status": "no_change",
       "verification_mode": "crosscheck",
       "successful_sources": [
         "lomba4d_sdy",
@@ -24,20 +24,9 @@
         "livenomor_sdy": 339
       },
       "verified_count": 299,
-      "new_count": 2,
+      "new_count": 0,
       "replaced_legacy_count": 0,
-      "new_results": [
-        {
-          "date": "2026-11-25",
-          "number": "9583",
-          "verification": "confirmed_2_sources"
-        },
-        {
-          "date": "2026-12-05",
-          "number": "2461",
-          "verification": "confirmed_2_sources"
-        }
-      ],
+      "new_results": [],
       "latest": {
         "id": 20261205,
         "tanggal": "05 Des 2026",
@@ -73,31 +62,37 @@
       ],
       "source_health": {},
       "last_successful_data_update": "2026-12-05T16:48:01+07:00",
-      "last_source_check": "2026-12-05T16:48:01+07:00",
+      "last_source_check": "2026-12-06T01:29:01+07:00",
       "latest_source_draw_date": "2026-12-05"
     },
     "SGP": {
       "market": "SGP",
-      "status": "no_change",
+      "status": "updated",
       "verification_mode": "crosscheck",
       "successful_sources": [
         "paitosgplengkap",
         "nexipools_sgp"
       ],
       "parsed_counts": {
-        "paitosgplengkap": 240,
+        "paitosgplengkap": 241,
         "nexipools_sgp": 30
       },
       "verified_count": 30,
-      "new_count": 0,
+      "new_count": 1,
       "replaced_legacy_count": 0,
-      "new_results": [],
+      "new_results": [
+        {
+          "date": "2026-12-05",
+          "number": "5635",
+          "verification": "confirmed_2_sources"
+        }
+      ],
       "latest": {
-        "id": 20261203,
-        "tanggal": "03 Des 2026",
-        "periode": "SGP-2533",
-        "nomor": "7612",
-        "result_date": "2026-12-03",
+        "id": 20261205,
+        "tanggal": "05 Des 2026",
+        "periode": "SGP-2534",
+        "nomor": "5635",
+        "result_date": "2026-12-05",
         "market": "SGP",
         "source_id": "paitosgplengkap",
         "source_name": "Paito SGP Lengkap",
@@ -106,13 +101,13 @@
           "paitosgplengkap",
           "nexipools_sgp"
         ],
-        "collected_at": "2026-12-05T02:01:20+07:00",
+        "collected_at": "2026-12-06T01:29:01+07:00",
         "verification": "confirmed_2_sources",
         "confirmations": 2
       },
       "latest_verified": {
-        "date": "2026-12-03",
-        "number": "7612",
+        "date": "2026-12-05",
+        "number": "5635",
         "verification": "confirmed_2_sources",
         "source_ids": [
           "paitosgplengkap",
@@ -121,9 +116,9 @@
       },
       "source_errors": [],
       "source_health": {},
-      "last_successful_data_update": "2026-12-05T02:01:20+07:00",
-      "last_source_check": "2026-12-05T16:48:01+07:00",
-      "latest_source_draw_date": "2026-12-03"
+      "last_successful_data_update": "2026-12-06T01:29:01+07:00",
+      "last_source_check": "2026-12-06T01:29:01+07:00",
+      "latest_source_draw_date": "2026-12-05"
     }
   }
 }
