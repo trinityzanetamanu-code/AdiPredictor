@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "retrieved_at": "2026-12-06T15:01:10+07:00",
+  "retrieved_at": "2026-12-06T23:59:13+07:00",
   "markets": {
     "SDY": {
       "market": "SDY",
@@ -88,7 +88,7 @@
   },
   "status": {
     "HK": {
-      "last_checked_at": "2026-12-06T15:01:10+07:00",
+      "last_checked_at": "2026-12-06T23:59:13+07:00",
       "last_valid_result": {
         "id": 20261128,
         "tanggal": "28 Nov 2026",
@@ -125,7 +125,7 @@
       "health": "FAILED"
     },
     "SDY": {
-      "last_checked_at": "2026-12-06T15:01:10+07:00",
+      "last_checked_at": "2026-12-06T23:59:13+07:00",
       "last_valid_result": {
         "id": 20261206,
         "tanggal": "06 Des 2026",
@@ -138,11 +138,12 @@
         "source_url": "https://www.lomba4dqueen.com/hasil/SY",
         "source_ids": [
           "lomba4d_sdy",
+          "waroengtogel_sdy",
           "livenomor_sdy"
         ],
-        "collected_at": "2026-12-06T15:01:10+07:00",
-        "verification": "confirmed_2_sources",
-        "confirmations": 2
+        "collected_at": "2026-12-06T23:59:13+07:00",
+        "verification": "confirmed_3_sources",
+        "confirmations": 3
       },
       "selected_source": "https://www.sydneypoolstoday.com/live.html",
       "source_draw_date": "2026-12-06",
