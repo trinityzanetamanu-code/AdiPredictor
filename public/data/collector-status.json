@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "collected_at": "2026-12-08T22:56:40+07:00",
+  "collected_at": "2026-12-09T20:45:15+07:00",
   "target_year": 2026,
   "timezone": "Asia/Jakarta",
   "markets": {
@@ -20,49 +20,54 @@
       ],
       "parsed_counts": {
         "lomba4d_sdy": 10,
-        "waroengtogel_sdy": 312,
+        "waroengtogel_sdy": 314,
         "livenomor_sdy": 342
       },
-      "verified_count": 302,
-      "new_count": 2,
+      "verified_count": 303,
+      "new_count": 3,
       "replaced_legacy_count": 0,
       "new_results": [
         {
-          "date": "2026-11-28",
-          "number": "6395",
+          "date": "2026-11-29",
+          "number": "5370",
           "verification": "confirmed_2_sources"
         },
         {
           "date": "2026-12-08",
           "number": "8876",
+          "verification": "confirmed_3_sources"
+        },
+        {
+          "date": "2026-12-09",
+          "number": "9270",
           "verification": "confirmed_2_sources"
         }
       ],
       "latest": {
-        "id": 20261208,
-        "tanggal": "08 Des 2026",
-        "periode": "SD-3629",
-        "nomor": "8876",
-        "result_date": "2026-12-08",
+        "id": 20261209,
+        "tanggal": "09 Des 2026",
+        "periode": "SD-3630",
+        "nomor": "9270",
+        "result_date": "2026-12-09",
         "market": "SDY",
         "source_id": "lomba4d_sdy",
         "source_name": "Lomba4D Sydney Results",
         "source_url": "https://www.lomba4dqueen.com/hasil/SY",
         "source_ids": [
           "lomba4d_sdy",
-          "livenomor_sdy"
+          "waroengtogel_sdy"
         ],
-        "collected_at": "2026-12-08T22:56:40+07:00",
+        "collected_at": "2026-12-09T20:45:15+07:00",
         "verification": "confirmed_2_sources",
         "confirmations": 2
       },
       "latest_verified": {
-        "date": "2026-12-08",
-        "number": "8876",
+        "date": "2026-12-09",
+        "number": "9270",
         "verification": "confirmed_2_sources",
         "source_ids": [
           "lomba4d_sdy",
-          "livenomor_sdy"
+          "waroengtogel_sdy"
         ]
       },
       "source_errors": [
@@ -72,9 +77,9 @@
         }
       ],
       "source_health": {},
-      "last_successful_data_update": "2026-12-08T22:56:40+07:00",
-      "last_source_check": "2026-12-08T22:56:40+07:00",
-      "latest_source_draw_date": "2026-12-08"
+      "last_successful_data_update": "2026-12-09T20:45:15+07:00",
+      "last_source_check": "2026-12-09T20:45:15+07:00",
+      "latest_source_draw_date": "2026-12-09"
     },
     "SGP": {
       "market": "SGP",
@@ -85,7 +90,7 @@
         "nexipools_sgp"
       ],
       "parsed_counts": {
-        "paitosgplengkap": 243,
+        "paitosgplengkap": 244,
         "nexipools_sgp": 30
       },
       "verified_count": 30,
@@ -93,17 +98,17 @@
       "replaced_legacy_count": 0,
       "new_results": [
         {
-          "date": "2026-12-07",
-          "number": "4804",
+          "date": "2026-12-09",
+          "number": "6172",
           "verification": "confirmed_2_sources"
         }
       ],
       "latest": {
-        "id": 20261207,
-        "tanggal": "07 Des 2026",
-        "periode": "SGP-2536",
-        "nomor": "4804",
-        "result_date": "2026-12-07",
+        "id": 20261209,
+        "tanggal": "09 Des 2026",
+        "periode": "SGP-2537",
+        "nomor": "6172",
+        "result_date": "2026-12-09",
         "market": "SGP",
         "source_id": "paitosgplengkap",
         "source_name": "Paito SGP Lengkap",
@@ -112,13 +117,13 @@
           "paitosgplengkap",
           "nexipools_sgp"
         ],
-        "collected_at": "2026-12-08T22:56:40+07:00",
+        "collected_at": "2026-12-09T20:45:15+07:00",
         "verification": "confirmed_2_sources",
         "confirmations": 2
       },
       "latest_verified": {
-        "date": "2026-12-07",
-        "number": "4804",
+        "date": "2026-12-09",
+        "number": "6172",
         "verification": "confirmed_2_sources",
         "source_ids": [
           "paitosgplengkap",
@@ -127,9 +132,9 @@
       },
       "source_errors": [],
       "source_health": {},
-      "last_successful_data_update": "2026-12-08T22:56:40+07:00",
-      "last_source_check": "2026-12-08T22:56:40+07:00",
-      "latest_source_draw_date": "2026-12-07"
+      "last_successful_data_update": "2026-12-09T20:45:15+07:00",
+      "last_source_check": "2026-12-09T20:45:15+07:00",
+      "latest_source_draw_date": "2026-12-09"
     }
   }
 }

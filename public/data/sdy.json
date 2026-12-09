@@ -1,5 +1,23 @@
 [
   {
+    "id": 20261209,
+    "tanggal": "09 Des 2026",
+    "periode": "SD-3630",
+    "nomor": "9270",
+    "result_date": "2026-12-09",
+    "market": "SDY",
+    "source_id": "lomba4d_sdy",
+    "source_name": "Lomba4D Sydney Results",
+    "source_url": "https://www.lomba4dqueen.com/hasil/SY",
+    "source_ids": [
+      "lomba4d_sdy",
+      "waroengtogel_sdy"
+    ],
+    "collected_at": "2026-12-09T20:45:15+07:00",
+    "verification": "confirmed_2_sources",
+    "confirmations": 2
+  },
+  {
     "id": 20261208,
     "tanggal": "08 Des 2026",
     "periode": "SD-3629",
@@ -11,11 +29,12 @@
     "source_url": "https://www.lomba4dqueen.com/hasil/SY",
     "source_ids": [
       "lomba4d_sdy",
+      "waroengtogel_sdy",
       "livenomor_sdy"
     ],
-    "collected_at": "2026-12-08T22:56:40+07:00",
-    "verification": "confirmed_2_sources",
-    "confirmations": 2
+    "collected_at": "2026-12-09T20:45:15+07:00",
+    "verification": "confirmed_3_sources",
+    "confirmations": 3
   },
   {
     "id": 20261207,
@@ -176,17 +195,16 @@
     "nomor": "5370",
     "result_date": "2026-11-29",
     "market": "SDY",
-    "source_id": "lomba4d_sdy",
-    "source_name": "Lomba4D Sydney Results",
-    "source_url": "https://www.lomba4dqueen.com/hasil/SY",
+    "source_id": "waroengtogel_sdy",
+    "source_name": "WaroengTogel SDY",
+    "source_url": "https://waroengtogel2.com/data-togel-sdy-2026/",
     "source_ids": [
-      "lomba4d_sdy",
       "waroengtogel_sdy",
       "livenomor_sdy"
     ],
-    "collected_at": "2026-12-05T02:01:20+07:00",
-    "verification": "confirmed_3_sources",
-    "confirmations": 3
+    "collected_at": "2026-12-09T20:45:15+07:00",
+    "verification": "confirmed_2_sources",
+    "confirmations": 2
   },
   {
     "id": 20261128,
