@@ -1,5 +1,43 @@
 [
   {
+    "id": 20261212,
+    "tanggal": "12 Des 2026",
+    "periode": "SD-3633",
+    "nomor": "4960",
+    "result_date": "2026-12-12",
+    "market": "SDY",
+    "source_id": "lomba4d_sdy",
+    "source_name": "Lomba4D Sydney Results",
+    "source_url": "https://www.lomba4dqueen.com/hasil/SY",
+    "source_ids": [
+      "lomba4d_sdy",
+      "waroengtogel_sdy",
+      "livenomor_sdy"
+    ],
+    "collected_at": "2026-12-13T01:56:15+07:00",
+    "verification": "confirmed_3_sources",
+    "confirmations": 3
+  },
+  {
+    "id": 20261211,
+    "tanggal": "11 Des 2026",
+    "periode": "SD-3632",
+    "nomor": "0672",
+    "result_date": "2026-12-11",
+    "market": "SDY",
+    "source_id": "lomba4d_sdy",
+    "source_name": "Lomba4D Sydney Results",
+    "source_url": "https://www.lomba4dqueen.com/hasil/SY",
+    "source_ids": [
+      "lomba4d_sdy",
+      "waroengtogel_sdy",
+      "livenomor_sdy"
+    ],
+    "collected_at": "2026-12-13T01:56:15+07:00",
+    "verification": "confirmed_3_sources",
+    "confirmations": 3
+  },
+  {
     "id": 20261210,
     "tanggal": "10 Des 2026",
     "periode": "SD-3631",
@@ -11,11 +49,12 @@
     "source_url": "https://www.lomba4dqueen.com/hasil/SY",
     "source_ids": [
       "lomba4d_sdy",
+      "waroengtogel_sdy",
       "livenomor_sdy"
     ],
-    "collected_at": "2026-12-11T03:16:46+07:00",
-    "verification": "confirmed_2_sources",
-    "confirmations": 2
+    "collected_at": "2026-12-13T01:56:15+07:00",
+    "verification": "confirmed_3_sources",
+    "confirmations": 3
   },
   {
     "id": 20261209,
@@ -157,17 +196,16 @@
     "nomor": "2692",
     "result_date": "2026-12-02",
     "market": "SDY",
-    "source_id": "lomba4d_sdy",
-    "source_name": "Lomba4D Sydney Results",
-    "source_url": "https://www.lomba4dqueen.com/hasil/SY",
+    "source_id": "waroengtogel_sdy",
+    "source_name": "WaroengTogel SDY",
+    "source_url": "https://waroengtogel2.com/data-togel-sdy-2026/",
     "source_ids": [
-      "lomba4d_sdy",
       "waroengtogel_sdy",
       "livenomor_sdy"
     ],
-    "collected_at": "2026-12-05T02:01:20+07:00",
-    "verification": "confirmed_3_sources",
-    "confirmations": 3
+    "collected_at": "2026-12-13T01:56:15+07:00",
+    "verification": "confirmed_2_sources",
+    "confirmations": 2
   },
   {
     "id": 20261201,
@@ -176,17 +214,16 @@
     "nomor": "8587",
     "result_date": "2026-12-01",
     "market": "SDY",
-    "source_id": "lomba4d_sdy",
-    "source_name": "Lomba4D Sydney Results",
-    "source_url": "https://www.lomba4dqueen.com/hasil/SY",
+    "source_id": "waroengtogel_sdy",
+    "source_name": "WaroengTogel SDY",
+    "source_url": "https://waroengtogel2.com/data-togel-sdy-2026/",
     "source_ids": [
-      "lomba4d_sdy",
       "waroengtogel_sdy",
       "livenomor_sdy"
     ],
-    "collected_at": "2026-12-05T02:01:20+07:00",
-    "verification": "confirmed_3_sources",
-    "confirmations": 3
+    "collected_at": "2026-12-13T01:56:15+07:00",
+    "verification": "confirmed_2_sources",
+    "confirmations": 2
   },
   {
     "id": 20261130,
