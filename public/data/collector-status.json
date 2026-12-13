@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "collected_at": "2026-12-13T14:55:43+07:00",
+  "collected_at": "2026-12-14T06:36:40+07:00",
   "target_year": 2026,
   "timezone": "Asia/Jakarta",
   "markets": {
@@ -20,22 +20,17 @@
       ],
       "parsed_counts": {
         "lomba4d_sdy": 10,
-        "waroengtogel_sdy": 317,
+        "waroengtogel_sdy": 318,
         "livenomor_sdy": 347
       },
       "verified_count": 307,
-      "new_count": 2,
+      "new_count": 1,
       "replaced_legacy_count": 0,
       "new_results": [
         {
-          "date": "2026-12-03",
-          "number": "8701",
-          "verification": "confirmed_2_sources"
-        },
-        {
           "date": "2026-12-13",
           "number": "7798",
-          "verification": "confirmed_2_sources"
+          "verification": "confirmed_3_sources"
         }
       ],
       "latest": {
@@ -50,18 +45,20 @@
         "source_url": "https://www.lomba4dqueen.com/hasil/SY",
         "source_ids": [
           "lomba4d_sdy",
+          "waroengtogel_sdy",
           "livenomor_sdy"
         ],
-        "collected_at": "2026-12-13T14:55:43+07:00",
-        "verification": "confirmed_2_sources",
-        "confirmations": 2
+        "collected_at": "2026-12-14T06:36:40+07:00",
+        "verification": "confirmed_3_sources",
+        "confirmations": 3
       },
       "latest_verified": {
         "date": "2026-12-13",
         "number": "7798",
-        "verification": "confirmed_2_sources",
+        "verification": "confirmed_3_sources",
         "source_ids": [
           "lomba4d_sdy",
+          "waroengtogel_sdy",
           "livenomor_sdy"
         ]
       },
@@ -72,32 +69,38 @@
         }
       ],
       "source_health": {},
-      "last_successful_data_update": "2026-12-13T14:55:43+07:00",
-      "last_source_check": "2026-12-13T14:55:43+07:00",
+      "last_successful_data_update": "2026-12-14T06:36:40+07:00",
+      "last_source_check": "2026-12-14T06:36:40+07:00",
       "latest_source_draw_date": "2026-12-13"
     },
     "SGP": {
       "market": "SGP",
-      "status": "no_change",
+      "status": "updated",
       "verification_mode": "crosscheck",
       "successful_sources": [
         "paitosgplengkap",
         "nexipools_sgp"
       ],
       "parsed_counts": {
-        "paitosgplengkap": 246,
+        "paitosgplengkap": 247,
         "nexipools_sgp": 30
       },
       "verified_count": 30,
-      "new_count": 0,
+      "new_count": 1,
       "replaced_legacy_count": 0,
-      "new_results": [],
+      "new_results": [
+        {
+          "date": "2026-12-13",
+          "number": "7787",
+          "verification": "confirmed_2_sources"
+        }
+      ],
       "latest": {
-        "id": 20261212,
-        "tanggal": "12 Des 2026",
-        "periode": "SGP-2539",
-        "nomor": "5310",
-        "result_date": "2026-12-12",
+        "id": 20261213,
+        "tanggal": "13 Des 2026",
+        "periode": "SGP-2540",
+        "nomor": "7787",
+        "result_date": "2026-12-13",
         "market": "SGP",
         "source_id": "paitosgplengkap",
         "source_name": "Paito SGP Lengkap",
@@ -106,13 +109,13 @@
           "paitosgplengkap",
           "nexipools_sgp"
         ],
-        "collected_at": "2026-12-13T01:56:15+07:00",
+        "collected_at": "2026-12-14T06:36:40+07:00",
         "verification": "confirmed_2_sources",
         "confirmations": 2
       },
       "latest_verified": {
-        "date": "2026-12-12",
-        "number": "5310",
+        "date": "2026-12-13",
+        "number": "7787",
         "verification": "confirmed_2_sources",
         "source_ids": [
           "paitosgplengkap",
@@ -121,9 +124,9 @@
       },
       "source_errors": [],
       "source_health": {},
-      "last_successful_data_update": "2026-12-13T01:56:15+07:00",
-      "last_source_check": "2026-12-13T14:55:43+07:00",
-      "latest_source_draw_date": "2026-12-12"
+      "last_successful_data_update": "2026-12-14T06:36:40+07:00",
+      "last_source_check": "2026-12-14T06:36:40+07:00",
+      "latest_source_draw_date": "2026-12-13"
     }
   }
 }

@@ -1,5 +1,23 @@
 [
   {
+    "id": 20261213,
+    "tanggal": "13 Des 2026",
+    "periode": "SGP-2540",
+    "nomor": "7787",
+    "result_date": "2026-12-13",
+    "market": "SGP",
+    "source_id": "paitosgplengkap",
+    "source_name": "Paito SGP Lengkap",
+    "source_url": "https://paitosgplengkap.org/data/2026/",
+    "source_ids": [
+      "paitosgplengkap",
+      "nexipools_sgp"
+    ],
+    "collected_at": "2026-12-14T06:36:40+07:00",
+    "verification": "confirmed_2_sources",
+    "confirmations": 2
+  },
+  {
     "id": 20261212,
     "tanggal": "12 Des 2026",
     "periode": "SGP-2539",
