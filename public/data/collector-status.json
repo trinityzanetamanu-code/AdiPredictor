@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "collected_at": "2026-12-14T18:00:11+07:00",
+  "collected_at": "2026-12-15T15:26:54+07:00",
   "target_year": 2026,
   "timezone": "Asia/Jakarta",
   "markets": {
@@ -20,30 +20,30 @@
       ],
       "parsed_counts": {
         "lomba4d_sdy": 10,
-        "waroengtogel_sdy": 319,
-        "livenomor_sdy": 348
+        "waroengtogel_sdy": 320,
+        "livenomor_sdy": 349
       },
-      "verified_count": 308,
+      "verified_count": 309,
       "new_count": 2,
       "replaced_legacy_count": 0,
       "new_results": [
         {
-          "date": "2026-12-04",
-          "number": "6774",
+          "date": "2026-12-05",
+          "number": "2461",
           "verification": "confirmed_2_sources"
         },
         {
-          "date": "2026-12-14",
-          "number": "0180",
+          "date": "2026-12-15",
+          "number": "6850",
           "verification": "confirmed_3_sources"
         }
       ],
       "latest": {
-        "id": 20261214,
-        "tanggal": "14 Des 2026",
-        "periode": "SD-3635",
-        "nomor": "0180",
-        "result_date": "2026-12-14",
+        "id": 20261215,
+        "tanggal": "15 Des 2026",
+        "periode": "SD-3636",
+        "nomor": "6850",
+        "result_date": "2026-12-15",
         "market": "SDY",
         "source_id": "lomba4d_sdy",
         "source_name": "Lomba4D Sydney Results",
@@ -53,13 +53,13 @@
           "waroengtogel_sdy",
           "livenomor_sdy"
         ],
-        "collected_at": "2026-12-14T18:00:11+07:00",
+        "collected_at": "2026-12-15T15:26:54+07:00",
         "verification": "confirmed_3_sources",
         "confirmations": 3
       },
       "latest_verified": {
-        "date": "2026-12-14",
-        "number": "0180",
+        "date": "2026-12-15",
+        "number": "6850",
         "verification": "confirmed_3_sources",
         "source_ids": [
           "lomba4d_sdy",
@@ -70,13 +70,13 @@
       "source_errors": [
         {
           "source": "datatogel_sdy",
-          "error": "Fetch gagal untuk https://w2.datatogel.fit/data-sdy/: HTTPSConnectionPool(host='w2.datatogel.fit', port=443): Max retries exceeded with url: /data-sdy/ (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1018)')))"
+          "error": "Fetch gagal untuk https://w2.datatogel.fit/data-sdy/: HTTPSConnectionPool(host='w2.datatogel.fit', port=443): Max retries exceeded with url: /data-sdy/ (Caused by NameResolutionError(\"HTTPSConnection(host='w2.datatogel.fit', port=443): Failed to resolve 'w2.datatogel.fit' ([Errno -2] Name or service not known)\"))"
         }
       ],
       "source_health": {},
-      "last_successful_data_update": "2026-12-14T18:00:11+07:00",
-      "last_source_check": "2026-12-14T18:00:11+07:00",
-      "latest_source_draw_date": "2026-12-14"
+      "last_successful_data_update": "2026-12-15T15:26:54+07:00",
+      "last_source_check": "2026-12-15T15:26:54+07:00",
+      "latest_source_draw_date": "2026-12-15"
     },
     "SGP": {
       "market": "SGP",
@@ -124,7 +124,7 @@
       "source_errors": [],
       "source_health": {},
       "last_successful_data_update": "2026-12-14T06:36:40+07:00",
-      "last_source_check": "2026-12-14T18:00:11+07:00",
+      "last_source_check": "2026-12-15T15:26:54+07:00",
       "latest_source_draw_date": "2026-12-13"
     }
   }
