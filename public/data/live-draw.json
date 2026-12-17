@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "retrieved_at": "2026-12-18T03:00:23+07:00",
+  "retrieved_at": "2026-12-18T06:28:22+07:00",
   "markets": {
     "SDY": {
       "market": "SDY",
@@ -88,7 +88,7 @@
   },
   "status": {
     "HK": {
-      "last_checked_at": "2026-12-18T03:00:23+07:00",
+      "last_checked_at": "2026-12-18T06:28:22+07:00",
       "last_valid_result": {
         "id": 20261128,
         "tanggal": "28 Nov 2026",
@@ -125,7 +125,7 @@
       "health": "FAILED"
     },
     "SDY": {
-      "last_checked_at": "2026-12-18T03:00:23+07:00",
+      "last_checked_at": "2026-12-18T06:28:22+07:00",
       "last_valid_result": {
         "id": 20261217,
         "tanggal": "17 Des 2026",
