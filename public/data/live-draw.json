@@ -1,32 +1,32 @@
 {
   "schema_version": 2,
-  "retrieved_at": "2026-12-20T11:45:51+07:00",
+  "retrieved_at": "2026-12-20T17:28:57+07:00",
   "markets": {
     "SDY": {
       "market": "SDY",
       "source": "SydneyPoolsToday Market Source",
       "source_url": "https://www.sydneypoolstoday.com/live.html",
-      "draw_date": "2026-12-19",
-      "first": "624082",
-      "second": "130949",
-      "third": "807454",
+      "draw_date": "2026-12-20",
+      "first": "775191",
+      "second": "859339",
+      "third": "819785",
       "starter": [
-        "383359"
+        "967614"
       ],
       "consolation": [
-        "460514"
+        "625757"
       ],
-      "full_first_prize_6d": "624082",
-      "derived_4d": "4082",
+      "full_first_prize_6d": "775191",
+      "derived_4d": "5191",
       "source_timezone": "Australia/Sydney",
       "market_timezone": "Australia/Sydney",
       "result_status": "unknown",
       "finality_evidence": null,
       "verification": "matches_prediction_dataset",
-      "retrieved_at": "2026-12-19T15:26:04+07:00",
-      "dataset_4d": "4082",
+      "retrieved_at": "2026-12-20T17:28:57+07:00",
+      "dataset_4d": "5191",
       "matches_dataset": true,
-      "dataset_latest_date": "2026-12-19",
+      "dataset_latest_date": "2026-12-20",
       "source_verification": "structurally_valid_single_source"
     },
     "HK": {
@@ -88,7 +88,7 @@
   },
   "status": {
     "HK": {
-      "last_checked_at": "2026-12-20T11:45:51+07:00",
+      "last_checked_at": "2026-12-20T17:28:57+07:00",
       "last_valid_result": {
         "id": 20261128,
         "tanggal": "28 Nov 2026",
@@ -125,13 +125,13 @@
       "health": "FAILED"
     },
     "SDY": {
-      "last_checked_at": "2026-12-20T11:45:51+07:00",
+      "last_checked_at": "2026-12-20T17:28:57+07:00",
       "last_valid_result": {
-        "id": 20261219,
-        "tanggal": "19 Des 2026",
-        "periode": "SD-3640",
-        "nomor": "4082",
-        "result_date": "2026-12-19",
+        "id": 20261220,
+        "tanggal": "20 Des 2026",
+        "periode": "SD-3641",
+        "nomor": "5191",
+        "result_date": "2026-12-20",
         "market": "SDY",
         "source_id": "lomba4d_sdy",
         "source_name": "Lomba4D Sydney Results",
@@ -141,12 +141,12 @@
           "waroengtogel_sdy",
           "livenomor_sdy"
         ],
-        "collected_at": "2026-12-19T15:26:04+07:00",
+        "collected_at": "2026-12-20T17:28:57+07:00",
         "verification": "confirmed_3_sources",
         "confirmations": 3
       },
       "selected_source": "https://www.sydneypoolstoday.com/live.html",
-      "source_draw_date": "2026-12-19",
+      "source_draw_date": "2026-12-20",
       "result_status": "unknown",
       "fetch_errors": [],
       "conflicts": [],
