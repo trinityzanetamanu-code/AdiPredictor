@@ -1,5 +1,41 @@
 [
   {
+    "id": 20261221,
+    "tanggal": "21 Des 2026",
+    "periode": "SGP-2546",
+    "nomor": "1431",
+    "result_date": "2026-12-21",
+    "market": "SGP",
+    "source_id": "paitosgplengkap",
+    "source_name": "Paito SGP Lengkap",
+    "source_url": "https://paitosgplengkap.org/data/2026/",
+    "source_ids": [
+      "paitosgplengkap",
+      "nexipools_sgp"
+    ],
+    "collected_at": "2026-12-22T00:20:49+07:00",
+    "verification": "confirmed_2_sources",
+    "confirmations": 2
+  },
+  {
+    "id": 20261220,
+    "tanggal": "20 Des 2026",
+    "periode": "SGP-2545",
+    "nomor": "0707",
+    "result_date": "2026-12-20",
+    "market": "SGP",
+    "source_id": "paitosgplengkap",
+    "source_name": "Paito SGP Lengkap",
+    "source_url": "https://paitosgplengkap.org/data/2026/",
+    "source_ids": [
+      "paitosgplengkap",
+      "nexipools_sgp"
+    ],
+    "collected_at": "2026-12-22T00:20:49+07:00",
+    "verification": "confirmed_2_sources",
+    "confirmations": 2
+  },
+  {
     "id": 20261219,
     "tanggal": "19 Des 2026",
     "periode": "SGP-2544",
