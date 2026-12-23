@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "collected_at": "2026-12-22T18:49:12+07:00",
+  "collected_at": "2026-12-23T17:43:40+07:00",
   "target_year": 2026,
   "timezone": "Asia/Jakarta",
   "markets": {
@@ -20,30 +20,30 @@
       ],
       "parsed_counts": {
         "lomba4d_sdy": 10,
-        "waroengtogel_sdy": 327,
-        "livenomor_sdy": 356
+        "waroengtogel_sdy": 328,
+        "livenomor_sdy": 357
       },
-      "verified_count": 316,
+      "verified_count": 317,
       "new_count": 2,
       "replaced_legacy_count": 0,
       "new_results": [
         {
-          "date": "2026-12-12",
-          "number": "4960",
+          "date": "2026-12-13",
+          "number": "7798",
           "verification": "confirmed_2_sources"
         },
         {
-          "date": "2026-12-22",
-          "number": "9606",
+          "date": "2026-12-23",
+          "number": "5394",
           "verification": "confirmed_3_sources"
         }
       ],
       "latest": {
-        "id": 20261222,
-        "tanggal": "22 Des 2026",
-        "periode": "SD-3643",
-        "nomor": "9606",
-        "result_date": "2026-12-22",
+        "id": 20261223,
+        "tanggal": "23 Des 2026",
+        "periode": "SD-3644",
+        "nomor": "5394",
+        "result_date": "2026-12-23",
         "market": "SDY",
         "source_id": "lomba4d_sdy",
         "source_name": "Lomba4D Sydney Results",
@@ -53,13 +53,13 @@
           "waroengtogel_sdy",
           "livenomor_sdy"
         ],
-        "collected_at": "2026-12-22T18:49:12+07:00",
+        "collected_at": "2026-12-23T17:43:40+07:00",
         "verification": "confirmed_3_sources",
         "confirmations": 3
       },
       "latest_verified": {
-        "date": "2026-12-22",
-        "number": "9606",
+        "date": "2026-12-23",
+        "number": "5394",
         "verification": "confirmed_3_sources",
         "source_ids": [
           "lomba4d_sdy",
@@ -74,9 +74,9 @@
         }
       ],
       "source_health": {},
-      "last_successful_data_update": "2026-12-22T18:49:12+07:00",
-      "last_source_check": "2026-12-22T18:49:12+07:00",
-      "latest_source_draw_date": "2026-12-22"
+      "last_successful_data_update": "2026-12-23T17:43:40+07:00",
+      "last_source_check": "2026-12-23T17:43:40+07:00",
+      "latest_source_draw_date": "2026-12-23"
     },
     "SGP": {
       "market": "SGP",
@@ -124,7 +124,7 @@
       "source_errors": [],
       "source_health": {},
       "last_successful_data_update": "2026-12-22T00:20:49+07:00",
-      "last_source_check": "2026-12-22T18:49:12+07:00",
+      "last_source_check": "2026-12-23T17:43:40+07:00",
       "latest_source_draw_date": "2026-12-21"
     }
   }
