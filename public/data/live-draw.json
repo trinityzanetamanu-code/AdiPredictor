@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "retrieved_at": "2026-12-26T03:53:49+07:00",
+  "retrieved_at": "2026-12-26T13:43:44+07:00",
   "markets": {
     "SDY": {
       "market": "SDY",
@@ -88,7 +88,7 @@
   },
   "status": {
     "HK": {
-      "last_checked_at": "2026-12-26T03:53:49+07:00",
+      "last_checked_at": "2026-12-26T13:43:44+07:00",
       "last_valid_result": {
         "id": 20261128,
         "tanggal": "28 Nov 2026",
@@ -125,7 +125,7 @@
       "health": "FAILED"
     },
     "SDY": {
-      "last_checked_at": "2026-12-26T03:53:49+07:00",
+      "last_checked_at": "2026-12-26T13:43:44+07:00",
       "last_valid_result": {
         "id": 20261225,
         "tanggal": "25 Des 2026",
@@ -148,12 +148,17 @@
       "selected_source": "https://www.sydneypoolstoday.com/live.html",
       "source_draw_date": "2026-12-25",
       "result_status": "unknown",
-      "fetch_errors": [],
+      "fetch_errors": [
+        {
+          "market": "SDY",
+          "error": "first harus exact 6 digit"
+        }
+      ],
       "conflicts": [],
       "dataset_conflict": false,
-      "cache_status": "source_observation",
+      "cache_status": "cache",
       "canonical_acceptance": null,
-      "health": "OBSERVED"
+      "health": "FAILED"
     }
   }
 }
