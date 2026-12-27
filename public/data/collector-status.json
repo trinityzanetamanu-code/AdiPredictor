@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "collected_at": "2026-12-26T20:46:13+07:00",
+  "collected_at": "2026-12-27T14:49:07+07:00",
   "target_year": 2026,
   "timezone": "Asia/Jakarta",
   "markets": {
@@ -21,49 +21,47 @@
       "parsed_counts": {
         "lomba4d_sdy": 10,
         "waroengtogel_sdy": 331,
-        "livenomor_sdy": 360
+        "livenomor_sdy": 361
       },
-      "verified_count": 320,
+      "verified_count": 321,
       "new_count": 2,
       "replaced_legacy_count": 0,
       "new_results": [
         {
-          "date": "2026-12-16",
-          "number": "8384",
+          "date": "2026-12-17",
+          "number": "2067",
           "verification": "confirmed_2_sources"
         },
         {
-          "date": "2026-12-26",
-          "number": "2506",
-          "verification": "confirmed_3_sources"
+          "date": "2026-12-27",
+          "number": "0963",
+          "verification": "confirmed_2_sources"
         }
       ],
       "latest": {
-        "id": 20261226,
-        "tanggal": "26 Des 2026",
-        "periode": "SD-3647",
-        "nomor": "2506",
-        "result_date": "2026-12-26",
+        "id": 20261227,
+        "tanggal": "27 Des 2026",
+        "periode": "SD-3648",
+        "nomor": "0963",
+        "result_date": "2026-12-27",
         "market": "SDY",
         "source_id": "lomba4d_sdy",
         "source_name": "Lomba4D Sydney Results",
         "source_url": "https://www.lomba4dqueen.com/hasil/SY",
         "source_ids": [
           "lomba4d_sdy",
-          "waroengtogel_sdy",
           "livenomor_sdy"
         ],
-        "collected_at": "2026-12-26T20:46:13+07:00",
-        "verification": "confirmed_3_sources",
-        "confirmations": 3
+        "collected_at": "2026-12-27T14:49:07+07:00",
+        "verification": "confirmed_2_sources",
+        "confirmations": 2
       },
       "latest_verified": {
-        "date": "2026-12-26",
-        "number": "2506",
-        "verification": "confirmed_3_sources",
+        "date": "2026-12-27",
+        "number": "0963",
+        "verification": "confirmed_2_sources",
         "source_ids": [
           "lomba4d_sdy",
-          "waroengtogel_sdy",
           "livenomor_sdy"
         ]
       },
@@ -74,13 +72,13 @@
         }
       ],
       "source_health": {},
-      "last_successful_data_update": "2026-12-26T20:46:13+07:00",
-      "last_source_check": "2026-12-26T20:46:13+07:00",
-      "latest_source_draw_date": "2026-12-26"
+      "last_successful_data_update": "2026-12-27T14:49:07+07:00",
+      "last_source_check": "2026-12-27T14:49:07+07:00",
+      "latest_source_draw_date": "2026-12-27"
     },
     "SGP": {
       "market": "SGP",
-      "status": "updated",
+      "status": "no_change",
       "verification_mode": "crosscheck",
       "successful_sources": [
         "paitosgplengkap",
@@ -91,15 +89,9 @@
         "nexipools_sgp": 30
       },
       "verified_count": 30,
-      "new_count": 1,
+      "new_count": 0,
       "replaced_legacy_count": 0,
-      "new_results": [
-        {
-          "date": "2026-12-26",
-          "number": "2207",
-          "verification": "confirmed_2_sources"
-        }
-      ],
+      "new_results": [],
       "latest": {
         "id": 20261226,
         "tanggal": "26 Des 2026",
@@ -130,7 +122,7 @@
       "source_errors": [],
       "source_health": {},
       "last_successful_data_update": "2026-12-26T20:46:13+07:00",
-      "last_source_check": "2026-12-26T20:46:13+07:00",
+      "last_source_check": "2026-12-27T14:49:07+07:00",
       "latest_source_draw_date": "2026-12-26"
     }
   }
