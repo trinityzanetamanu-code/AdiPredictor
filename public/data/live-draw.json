@@ -1,29 +1,29 @@
 {
   "schema_version": 2,
-  "retrieved_at": "2027-01-02T13:00:35+07:00",
+  "retrieved_at": "2027-01-02T20:26:53+07:00",
   "markets": {
     "SDY": {
       "market": "SDY",
       "source": "SydneyPoolsToday Market Source",
       "source_url": "https://www.sydneypoolstoday.com/live.html",
-      "draw_date": "2027-01-01",
-      "first": "670273",
-      "second": "461032",
-      "third": "328767",
+      "draw_date": "2027-01-02",
+      "first": "469631",
+      "second": "348923",
+      "third": "975662",
       "starter": [
-        "522104"
+        "629329"
       ],
       "consolation": [
-        "693502"
+        "009877"
       ],
-      "full_first_prize_6d": "670273",
-      "derived_4d": "0273",
+      "full_first_prize_6d": "469631",
+      "derived_4d": "9631",
       "source_timezone": "Australia/Sydney",
       "market_timezone": "Australia/Sydney",
       "result_status": "unknown",
       "finality_evidence": null,
       "verification": "dataset_date_mismatch",
-      "retrieved_at": "2027-01-01T17:49:51+07:00",
+      "retrieved_at": "2027-01-02T20:26:53+07:00",
       "dataset_4d": "0655",
       "matches_dataset": null,
       "dataset_latest_date": "2026-12-31",
@@ -88,7 +88,7 @@
   },
   "status": {
     "HK": {
-      "last_checked_at": "2027-01-02T13:00:35+07:00",
+      "last_checked_at": "2027-01-02T20:26:53+07:00",
       "last_valid_result": {
         "id": 20261128,
         "tanggal": "28 Nov 2026",
@@ -125,7 +125,7 @@
       "health": "FAILED"
     },
     "SDY": {
-      "last_checked_at": "2027-01-02T13:00:35+07:00",
+      "last_checked_at": "2027-01-02T20:26:53+07:00",
       "last_valid_result": {
         "id": 20261231,
         "tanggal": "31 Des 2026",
@@ -145,7 +145,7 @@
         "confirmations": 2
       },
       "selected_source": "https://www.sydneypoolstoday.com/live.html",
-      "source_draw_date": "2027-01-01",
+      "source_draw_date": "2027-01-02",
       "result_status": "unknown",
       "fetch_errors": [],
       "conflicts": [],
